@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "title": "Classic Denim Jacket",
+    "description": "Vintage-inspired jacket with modern fit.",
+    "price": 59.99,
+    "category": "Women",
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1520975916090-3105956dac38?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": 2,
+    "title": "Essential White Sneakers",
+    "description": "All-day comfort with timeless style.",
+    "price": 74.99,
+    "category": "Men",
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": 3,
+    "title": "Leather Crossbody Bag",
+    "description": "Compact, premium, and versatile.",
+    "price": 89.99,
+    "category": "Accessories",
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": 4,
+    "title": "Smart Fitness Watch",
+    "description": "Track health with precision sensors.",
+    "price": 129.99,
+    "category": "Electronics",
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1519558260268-cde7e03a0152?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": 5,
+    "title": "Airy Linen Shirt",
+    "description": "Breathable fabric perfect for summers.",
+    "price": 39.99,
+    "category": "Men",
+    "rating": 4.2,
+    "image": "https://images.unsplash.com/photo-1548883354-7622d3df6f14?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": 6,
+    "title": "Minimal Gold Necklace",
+    "description": "Delicate shine for every occasion.",
+    "price": 49.99,
+    "category": "Accessories",
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1520975916090-3105956dac38?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": 7,
+    "title": "Noise-Cancelling Headphones",
+    "description": "Immersive sound and comfort.",
+    "price": 199.99,
+    "category": "Electronics",
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1518441902113-c1d3b191a7d2?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": 8,
+    "title": "Flowy Maxi Dress",
+    "description": "Elegant silhouette and soft fabric.",
+    "price": 69.99,
+    "category": "Women",
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1456327102063-fb5054efe647?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": 9,
+    "title": "Slim Chinos",
+    "description": "Tailored fit with stretch.",
+    "price": 44.99,
+    "category": "Men",
+    "rating": 4.1,
+    "image": "https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": 10,
+    "title": "Wireless Earbuds",
+    "description": "Compact design, powerful sound.",
+    "price": 59.99,
+    "category": "Electronics",
+    "rating": 4.3,
+    "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": 11,
+    "title": "Silk Scarf",
+    "description": "Luxurious feel with vibrant prints.",
+    "price": 34.99,
+    "category": "Accessories",
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1520975916090-3105956dac38?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": 12,
+    "title": "Trail Running Shoes",
+    "description": "Cushioning and grip for any terrain.",
+    "price": 94.99,
+    "category": "Men",
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1611259183327-4212cc9ac1eb?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": 13,
+    "title": "Cozy Knit Sweater",
+    "description": "Soft warmth for chilly days.",
+    "price": 54.99,
+    "category": "Women",
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1544441893-675973e319d3?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": 14,
+    "title": "Stainless Steel Water Bottle",
+    "description": "Insulated and eco-friendly.",
+    "price": 24.99,
+    "category": "Accessories",
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1516822003754-cca485356ecb?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": 15,
+    "title": "Bluetooth Speaker",
+    "description": "Rich sound in a compact body.",
+    "price": 79.99,
+    "category": "Electronics",
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1585386959984-a4155223166f?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": 16,
+    "title": "Athleisure Joggers",
+    "description": "Comfort meets performance.",
+    "price": 49.99,
+    "category": "Men",
+    "rating": 4.3,
+    "image": "https://images.unsplash.com/photo-1571907480495-2f94d32b0d9b?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": 17,
+    "title": "Tote Bag",
+    "description": "Roomy everyday carry.",
+    "price": 29.99,
+    "category": "Accessories",
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": 18,
+    "title": "Lightweight Hoodie",
+    "description": "Layer up without bulk.",
+    "price": 39.99,
+    "category": "Women",
+    "rating": 4.2,
+    "image": "https://images.unsplash.com/photo-1602810318383-8f8e9f2cbfdf?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": 19,
+    "title": "Wireless Charger",
+    "description": "Fast and convenient charging.",
+    "price": 29.99,
+    "category": "Electronics",
+    "rating": 4.1,
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": 20,
+    "title": "Aviator Sunglasses",
+    "description": "Classic frames with UV protection.",
+    "price": 49.99,
+    "category": "Accessories",
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?q=80&w=1200&auto=format&fit=crop"
+  }
+]
